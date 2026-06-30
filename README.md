@@ -115,7 +115,7 @@ No unauthorized testing was performed against production systems.
 Certified Ethical Hacker (CEH)
 
 LinkedIn:
-https://linkedin.com/in/YOUR-LINK
+https://www.linkedin.com/in/pandhare-shubham/
 
 Portfolio:
 https://shubhampandhare.online
